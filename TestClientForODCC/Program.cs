@@ -7,7 +7,7 @@ Console.WriteLine("欢迎使用ODCC测试客户端");
 string url, user, password;
 
 #if DEBUG
-url = "http://server.ylservice365.com:3002";
+url = "http://127.0.0.1:3002";
 user = "admin";
 password = "admin";
 #else
